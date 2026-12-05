@@ -1,49 +1,58 @@
-# The World in One Day — Saturday 5 December 2026
+# THE WORLD IN ONE DAY — Saturday 5 December 2026
 
-[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
-[![rank](https://make.fun/badge/news-image-20261205/yusfiyan/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205)
-[![reward](https://make.fun/badge/news-image-20261205/yusfiyan/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
+[![make.fun](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/c/news-image-20261205)
+[![make.fun](https://make.fun/badge/news-image-20261205/yusfiyan/news-image-20261205/rank.svg)](https://make.fun/c/news-image-20261205)
+[![make.fun](https://make.fun/badge/news-image-20261205/yusfiyan/news-image-20261205/reward.svg)](https://make.fun/c/news-image-20261205)
 
-A one-page newspaper front page for Saturday 5 December 2026, drawn entirely
-from code. No image files, no font files, no network, no randomness: a
-hand-built 5×7 pixel font (each glyph is seven 5-bit numbers), a small RGB
-canvas with its own line/circle/frame helpers, and a PNG writer whose CRC32
-table is computed at runtime and whose pixels are compressed with Node's
-built-in zlib. Two runs produce byte-identical output.
-
-## The seven stories
-
-1. **BITCOIN BELOW $50,000** — Bitcoin crashes below $50,000 on
-   encryption-security fears (Wall Street Journal).
-2. **BOLTON JAILED** — Ex-Trump adviser John Bolton sentenced to six months
-   in prison for mishandling classified material (BBC).
-3. **US JET DOWN IN HORMUZ** — A US fighter jet crashes in the Strait of
-   Hormuz; the pilot is rescued by a drone boat.
-4. **FIVE DEAD AT RUSSIAN NUCLEAR SITE** — Blast and fire at the Sarov
-   nuclear research centre kill five.
-5. **HAITI FIGHTS BACK** — Forces retake a power plant and Coast Guard HQ
-   from gangs near Port-au-Prince (AP).
-6. **KIM ENDS CHINA VISIT** — Kim Jong Un concludes a state visit to China;
-   Xi pledges closer ties.
-7. **GRENADES IN LEBANON** — Grenade attack injures Lebanese soldiers amid
-   Hezbollah protests.
-
-Plus an **IN BRIEF** strip (India's women's reservation bills, the UN's
-$2.8bn Horn of Africa appeal, Germany summoning Russia's ambassador, Gukesh
-vs Sindarov at the World Chess final, AI-risk principles, Papua, Tesla FSD in
-China, India's rate rise) and a **THE DAY IN NUMBERS** strip.
+A dense one-page newspaper drawn entirely from code — 28 dated stories from
+Saturday 5 December 2026, rendered with a hand-built 5x7 bitmap font, a small
+canvas, and a hand-rolled PNG encoder. Node 22 stdlib only; no network, no
+randomness, no binary assets. Two runs produce byte-identical output.
 
 ## Run
 
 ```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.png (1024x1024)
 ```
 
-Writes `out/entry.png` — 1024×1024, well under the 1 MiB cap.
+## Stories
 
-## Layout
+Lead: **BITCOIN BELOW $50,000** — Bitcoin crashes below $50,000 on
+encryption-security fears (Wall Street Journal), with a crashing-chart
+illustration.
 
-A black-and-red masthead with the date in red, a full-width lead story with
-a drawn price chart, two rows of three stories (each with its own small
-procedural illustration: prison bars, a diving jet, an atom, a cooling tower,
-two flags, a grenade burst), then the briefs and the numbers band.
+Briefs (27):
+
+1. BOLTON JAILED — John Bolton gets six months for mishandling classified material.
+2. US JET DOWN IN HORMUZ — Fighter jet crashes in the Strait of Hormuz; pilot rescued by drone boat.
+3. FIVE DEAD AT SAROV — Blast and fire at Russia's Sarov nuclear research centre kill five.
+4. HAITI FIGHTS BACK — Forces retake power plant and Coast Guard HQ from gangs near Port-au-Prince.
+5. KIM ENDS CHINA VISIT — Kim Jong Un concludes state visit; Xi pledges closer ties.
+6. GRENADES IN LEBANON — Grenade attack injures Lebanese soldiers amid Hezbollah protests.
+7. INDIA PASSES WOMEN'S QUOTA — Parliament approves 33% women's reservation and delimitation bills.
+8. UN APPEALS $2.8BN — UN seeks $2.8 billion to fight hunger and famine risk in the Horn of Africa.
+9. GERMANY SUMMONS ENVOY — Berlin summons Russia's ambassador after drone strike damages its Kyiv embassy.
+10. GUKESH DRAWS GAME 9 — Sindarov keeps the lead in the World Chess Championship final.
+11. KING CHARLES ON AI — King Charles III and tech leaders unveil principles on AI risks.
+12. PAPUA TOLL 62 — Death toll in Papua unrest rises to 62 after independence anniversary.
+13. TESLA FSD IN CHINA — Tesla's Full Self-Driving launches in China as Level 2 driver assistance.
+14. INDIA HIKES RATE — India's central bank raises its key rate 50bp to 6%.
+15. IRAN OPEN TO TALKS — Iranian president says Iran is ready for dialogue with the US.
+16. OKINAWA RULES — US military sets new off-base rules after the Okinawa murder case.
+17. ABBY CHOI VERDICT — Hong Kong court convicts ex-husband and in-laws in influencer's murder; life sentences.
+18. GONZALEZ RETURNS — Exiled opposition leader Edmundo Gonzalez returns to Venezuela.
+19. US ARRESTS RUSSIAN REPORTER — US arrests Russian state TV correspondent on immigration and sanctions charges.
+20. NOBEL CHAIR OUSTED — Norway ousts Nobel Peace Committee head in a first in the prize's 125-year history.
+21. ESTONIA SHUTS BORDER — Estonia closes road and pedestrian crossings with Russia for six months.
+22. GAZA PEACEKEEPERS — Israel approves a pilot deployment of foreign peacekeepers to Gaza.
+23. DUTERTE TRIAL BEGINS — Rodrigo Duterte's ICC trial opens over the 'war on drugs'.
+24. TRUMP PARDONS HOLIDAY — Trump grants a posthumous pardon to jazz singer Billie Holiday.
+25. POPE REMOVES PATRIARCHS — Pope Leo XIV approves the removal of two Eastern Rite patriarchs.
+26. NVIDIA MISSES DEADLINE — Nvidia misses its quarterly report deadline over internal financial controls.
+27. FORT HOOD EXECUTION — US Army reschedules the Fort Hood shooter's execution for 5 December.
+
+Bottom strip: **THE DAY IN NUMBERS** — $50,000 · 6 MONTHS · 5 DEAD / 62 DEAD · $2.8BN · 33%.
+
+## License
+
+SPDX-License-Identifier: MIT — see LICENSE.
